@@ -12,6 +12,9 @@ pairs(iris[, 1:4], col = cols[as.character(iris$Species)],
 
 
 #box plots of all data types for each flower classification
+      
+par(mfrow = c(2, 2)) #to put all boxplots on the same figure
+      
 boxplot(Sepal.Width ~ Species, data = iris,
         main = "Boxplot of Sepal Width",
         ylab = "Sepal width (cm)",
@@ -36,7 +39,7 @@ boxplot(Petal.Length ~ Species, data = iris,
         xlab = "Species",
         col = "red")
 
-
+par(mfrow = c(1, 1)) #reverting
 
 #stuff below is building the histograms to visualize overlap between species
 
